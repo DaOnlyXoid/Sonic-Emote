@@ -5,6 +5,7 @@ A Fortnite dev source using **mitmproxy** that unlocks the Sonic Battle Pass pag
 <p align="center">
   <img src="https://raw.githubusercontent.com/DaOnlyXoid/Sonic-Emote/main/example.gif" alt="Sonic Emote Example" width="300">
 </p>
+
 ## How to Use
 
 ### 1. Locate the Emote
