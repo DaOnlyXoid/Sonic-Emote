@@ -2,6 +2,7 @@
 
 A Fortnite dev source using **mitmproxy** that unlocks the Sonic Battle Pass page intro as an in-game emote. The emote, `EID_SaltyBrim_Intro`, allows you to temporarily become invincible while moving at extremely high speeds, creating a unique teleportation-like effect during gameplay.
 
+\<p align="center">   \<img src="[https://github.com/DaOnlyXoid/Sonic-Emote/raw/main/example.gif](https://github.com/DaOnlyXoid/Sonic-Emote/raw/main/example.gif)" alt="Sonic Intro Emote Gameplay" width="700"> \</p>
 
 ## How to Use
 
